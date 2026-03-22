@@ -23,11 +23,8 @@
 
 Нужны следующие переменные:
 
-- `FOLDER_ID`
-- `API_KEY`
-- `AGENT_APPLICANT`
-- `AGENT_STUDENT`
-- `AGENT_PARENT`
+- `YC_API_KEY`
+- `YC_FOLDER_ID`
 
 ## Формат запроса
 
